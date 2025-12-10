@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layoutDirection="ltr"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dip"
+            android:layout_weight="1">
+
+            <!-- Put all connent data  here -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#232323"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:weightSum="1">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.92"
+                    android:orientation="horizontal"
+                    android:weightSum="1">
+
+
+                    <androidx.appcompat.widget.Toolbar
+                        android:id="@+id/toolbar"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:theme="@style/ToolbarColoredBackBlue"
+                        android:visibility="visible">
+
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/opensanssemibold"
+                            android:text="@string/currency_convert"
+                            android:textColor="#FFFFFF"
+                            android:textSize="17sp" />
+
+
+                    </androidx.appcompat.widget.Toolbar>
+
+                    <ImageView
+                        android:id="@+id/imgBack"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_alignParentLeft="true"
+                        android:layout_centerVertical="true"
+                        android:padding="15dp"
+                        android:src="@drawable/ic_back" />
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.08"
+                    android:orientation="vertical"
+                    android:weightSum="1">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="20dp"
+                        android:layout_marginTop="10dp">
+
+                        <TextView
+                            android:id="@+id/txt_from"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensansregular"
+                            android:text="@string/from"
+                            android:textColor="#696B6E"
+                            android:textSize="20sp" />
+
+
+                        <LinearLayout
+                            android:layout_width="130dp"
+                            android:layout_height="60dp"
+                            android:background="#232323"
+                            android:orientation="horizontal"
+                            android:layout_below="@+id/txt_from">
+
+                            <ImageView
+                                android:id="@+id/imgFrom"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_india"
+                                android:layout_marginEnd="8dp"/>
+
+                            <TextView
+                                android:id="@+id/tvFromCurrency"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="INR"
+                                android:textSize="18sp"
+                                android:textColor="#FFFFFF"
+                                android:fontFamily="@font/opensansregular"
+                                android:layout_marginStart="5dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginEnd="8dp"/>
+
+                            <ImageView
+                                android:id="@+id/imgFromdown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_drop_down"/>
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/tvFromValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/txt_from"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:fontFamily="@font/opensansregular"
+                            android:padding="10dp"
+                            android:text="1"
+                            android:textColor="#FFFFFF"
+                            android:textSize="25sp" />
+
+
+                        <TextView
+                            android:id="@+id/tvFromSymbol"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/txt_from"
+                            android:layout_toLeftOf="@+id/tvFromValue"
+                            android:layout_centerVertical="true"
+                            android:fontFamily="@font/opensansregular"
+                            android:padding="10dp"
+                            android:text="₹"
+                            android:textColor="#FFFFFF"
+                            android:textSize="25sp" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="20dp"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:padding="10dp">
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:background="#696B6E" />
+
+                        <ImageView
+                            android:id="@+id/imgSwap"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginHorizontal="16dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/ic_switch" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1"
+                            android:background="#696B6E" />
+                    </LinearLayout>
+
+
+                    <RelativeLayout
+                        android:id="@+id/rel_To"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="20dp"
+                        android:layout_marginTop="10dp">
+
+                        <TextView
+                            android:id="@+id/txt_To"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/opensansregular"
+                            android:text="@string/to"
+                            android:textColor="#696B6E"
+                            android:textSize="20sp" />
+
+
+                        <LinearLayout
+                            android:layout_width="130dp"
+                            android:layout_height="60dp"
+                            android:background="#232323"
+                            android:orientation="horizontal"
+                            android:layout_below="@+id/txt_To">
+
+                            <ImageView
+                                android:id="@+id/imgTo"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_usa"
+                                android:layout_marginEnd="8dp"/>
+
+                            <TextView
+                                android:id="@+id/tvToCurrency"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="USD"
+                                android:textSize="18sp"
+                                android:textColor="#FFFFFF"
+                                android:fontFamily="@font/opensansregular"
+                                android:layout_marginStart="5dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginEnd="8dp"/>
+
+                            <ImageView
+                                android:id="@+id/imgTodown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_gravity="center_vertical"
+                                android:src="@drawable/ic_drop_down"/>
+                        </LinearLayout>
+
+
+                        <TextView
+                            android:id="@+id/tvToValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/txt_To"
+                            android:layout_alignParentRight="true"
+                            android:layout_centerVertical="true"
+                            android:fontFamily="@font/opensansregular"
+                            android:padding="10dp"
+                            android:text="0"
+                            android:textColor="#FD7642"
+                            android:textSize="25sp" />
+
+                        <TextView
+                            android:id="@+id/tvToSymbol"
+                            android:layout_toLeftOf="@+id/tvToValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/txt_To"
+                            android:layout_centerVertical="true"
+                            android:fontFamily="@font/opensansregular"
+                            android:padding="10dp"
+                            android:text="$"
+                            android:textColor="#FD7642"
+                            android:textSize="25sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/relTryagain"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/rel_To"
+                        android:layout_marginBottom="5dp"
+                        android:layout_gravity="end"
+                        android:layout_marginEnd="20sp"
+                        android:visibility="gone"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/btn_black">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginVertical="7dp"
+                            android:fontFamily="@font/opensansregular"
+                            android:maxLines="1"
+                            android:text="@string/try_again"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp" />
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/relCheckRate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/relTryagain"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="40dp"
+                        android:background="@drawable/btn_oranage">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="40dp"
+                            android:layout_marginVertical="7dp"
+                            android:fontFamily="@font/opensansregular"
+                            android:maxLines="1"
+                            android:text="@string/check_rate"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp" />
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/adView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

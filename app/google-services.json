@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "446716297400",
+    "project_id": "currency-calculator-3b5de",
+    "storage_bucket": "currency-calculator-3b5de.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446716297400:android:f11e59ae66bff6ec5eb44d",
+        "android_client_info": {
+          "package_name": "currency.converter.all.currency.exchange.rate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "446716297400-rpf0ta30jukt5qbl01avjbreag3pl0a5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiYqI8sh1BpeQvUq2ZSqvJpJfUVeNOqe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "446716297400-rpf0ta30jukt5qbl01avjbreag3pl0a5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

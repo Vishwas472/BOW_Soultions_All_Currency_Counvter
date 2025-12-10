@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">Tukar\nMata Wang</string>
+    <string name="currency_nrate">Kadar\nMata Wang</string>
+    <string name="currency_ncalc">Kira\nMata Wang</string>
+    <string name="all_ncurrencies">Semua\nMata Wang</string>
+    <string name="currency_nscan">Imbas\nMata Wang</string>
+    <string name="first">Pertama</string>
+    <string name="second">Kedua</string>
+    <string name="third">Ketiga</string>
+    <string name="fourth">Keempat</string>
+    <string name="fifth">Kelima</string>
+    <string name="loading">Sedang memuat...</string>
+    <string name="from">Dari</string>
+    <string name="to">Ke</string>
+    <string name="widget">Widget</string>
+    <string name="base_currency">Mata Wang Asas</string>
+    <string name="add">Tambah</string>
+    <string name="add_widget">Tambah Widget</string>
+    <string name="currency_convert">Tukar Mata Wang</string>
+    <string name="today">Hari Ini</string>
+    <string name="currency_rate">Kadar Mata Wang</string>
+    <string name="check_rate">Semak Kadar</string>
+    <string name="all_currencies">Semua Mata Wang</string>
+    <string name="search_currency_or_country">Cari Mata Wang atau Negara</string>
+    <string name="exit_application">Keluar Aplikasi</string>
+    <string name="are_you_sure_you_want_to_exit">Adakah anda pasti mahu keluar?</string>
+    <string name="no">Tidak</string>
+    <string name="yes">Ya</string>
+    <string name="language">Bahasa</string>
+    <string name="search_currencies">Cari Mata Wang</string>
+    <string name="setting">Tetapan</string>
+    <string name="contact_us">Hubungi Kami</string>
+    <string name="share_app">Kongsi Aplikasi</string>
+    <string name="rate_us">Nilai Kami</string>
+    <string name="privacy_policy">Dasar Privasi</string>
+    <string name="pick_image_intent_chooser_title">Pilih Imej</string>
+    <string name="currency_scan">Imbasan Mata Wang</string>
+    <string name="currency_details">Butiran Mata Wang</string>
+    <string name="progressing">Sedang Berjalan</string>
+    <string name="try_again">Cuba Semula</string>
+    <string name="information">Maklumat</string>
+    <string name="face_value">Nilai Muka</string>
+    <string name="country">Negara</string>
+    <string name="country_code">Kod Negara</string>
+    <string name="crop_image">Potong Imej</string>
+
+</resources>

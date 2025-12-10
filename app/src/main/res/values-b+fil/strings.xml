@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">Pera\nPalitan</string>
+    <string name="currency_nrate">Pera\nRate</string>
+    <string name="currency_ncalc">Pera\nKalkulador</string>
+    <string name="all_ncurrencies">Lahat ng\nPera</string>
+    <string name="currency_nscan">Pagsusuri ng\nPera</string>
+    <string name="first">Una</string>
+    <string name="second">Pangalawa</string>
+    <string name="third">Pangatlo</string>
+    <string name="fourth">Pang-apat</string>
+    <string name="fifth">Pang-lima</string>
+    <string name="loading">Naglo-load...</string>
+    <string name="from">Mula sa</string>
+    <string name="to">Sa</string>
+    <string name="widget">Widget</string>
+    <string name="base_currency">Pangunahing Pera</string>
+    <string name="add">Idagdag</string>
+    <string name="add_widget">Magdagdag ng Widget</string>
+    <string name="currency_convert">Pagpalit ng Pera</string>
+    <string name="today">Ngayon</string>
+    <string name="currency_rate">Rate ng Pera</string>
+    <string name="check_rate">Suriin ang Rate</string>
+    <string name="all_currencies">Lahat ng Pera</string>
+    <string name="search_currency_or_country">Maghanap ng Pera o Bansa</string>
+    <string name="exit_application">Lumabas sa App</string>
+    <string name="are_you_sure_you_want_to_exit">Sigurado ka bang gusto mong lumabas?</string>
+    <string name="no">Hindi</string>
+    <string name="yes">Oo</string>
+    <string name="language">Wika</string>
+    <string name="search_currencies">Maghanap ng Pera</string>
+    <string name="setting">Mga Setting</string>
+    <string name="contact_us">Makipag-ugnayan sa Amin</string>
+    <string name="share_app">Ibahagi ang App</string>
+    <string name="rate_us">I-rate Kami</string>
+    <string name="privacy_policy">Patakaran sa Pagkapribado</string>
+    <string name="pick_image_intent_chooser_title">Pumili ng Larawan</string>
+    <string name="currency_scan">Pag-scan ng Salapi</string>
+    <string name="currency_details">Detalye ng Salapi</string>
+    <string name="progressing">Pinoproseso</string>
+    <string name="try_again">Subukang Muli</string>
+    <string name="information">Impormasyon</string>
+    <string name="face_value">Halaga ng Mukha</string>
+    <string name="country">Bansa</string>
+    <string name="country_code">Code ng Bansa</string>
+    <string name="crop_image">Putulin ang Larawan</string>
+
+</resources>

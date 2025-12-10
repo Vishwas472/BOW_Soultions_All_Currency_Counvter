@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">Convertir\nDevise</string>
+    <string name="currency_nrate">Taux\nDevise</string>
+    <string name="currency_ncalc">Calcul\nDevise</string>
+    <string name="all_ncurrencies">Toutes les\nDevises</string>
+    <string name="currency_nscan">Scanner\nDevise</string>
+    <string name="first">Premier</string>
+    <string name="second">Deuxième</string>
+    <string name="third">Troisième</string>
+    <string name="fourth">Quatrième</string>
+    <string name="fifth">Cinquième</string>
+    <string name="loading">Chargement...</string>
+    <string name="from">De</string>
+    <string name="to">À</string>
+    <string name="widget">Widget</string>
+    <string name="base_currency">Devise de base</string>
+    <string name="add">Ajouter</string>
+    <string name="add_widget">Ajouter un Widget</string>
+    <string name="currency_convert">Conversion de Devise</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="currency_rate">Taux de Devise</string>
+    <string name="check_rate">Vérifier le Taux</string>
+    <string name="all_currencies">Toutes les devises</string>
+    <string name="search_currency_or_country">Rechercher une devise ou un pays</string>
+    <string name="exit_application">Quitter l\'application</string>
+    <string name="are_you_sure_you_want_to_exit">Êtes-vous sûr de vouloir quitter ?</string>
+    <string name="no">Non</string>
+    <string name="yes">Oui</string>
+    <string name="language">Langue</string>
+    <string name="search_currencies">Rechercher des devises</string>
+    <string name="setting">Paramètres</string>
+    <string name="contact_us">Contactez-nous</string>
+    <string name="share_app">Partager l\'application</string>
+    <string name="rate_us">Évaluez-nous</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="pick_image_intent_chooser_title">Choisir une image</string>
+    <string name="currency_scan">Analyse de devise</string>
+    <string name="currency_details">Détails de la devise</string>
+    <string name="progressing">En cours</string>
+    <string name="try_again">Réessayer</string>
+    <string name="information">Informations</string>
+    <string name="face_value">Valeur faciale</string>
+    <string name="country">Pays</string>
+    <string name="country_code">Code pays</string>
+    <string name="crop_image">Rogner l\'image</string>
+
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr"
+    android:orientation="vertical">
+
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:background="@drawable/bg_removeads"
+            android:layout_marginHorizontal="20dp"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/img_Primiume"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/ic_primium" />
+
+            <TextView
+                android:id="@+id/txt_RemoveAds"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/img_Primiume"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/opensanssemibold"
+                android:text="Remove Ads"
+                android:textColor="@color/white"
+                android:textSize="22sp" />
+
+
+
+            <ImageView
+                android:id="@+id/img_close"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:padding="12dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="20dp"
+                android:src="@drawable/ic_close__1_p" />
+
+            <TextView
+                android:id="@+id/txt_purachase_now"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_RemoveAds"
+                android:layout_centerHorizontal="true"
+                android:fontFamily="@font/opensanssemibold"
+                android:gravity="center"
+                android:textColor="#272727"
+                android:textSize="18sp" />
+
+            <RelativeLayout
+                android:id="@+id/rel_purchase_now"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txt_purachase_now"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/btn_oranage_rectangle">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginVertical="6dp"
+                    android:text="Purchase Now"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp" />
+            </RelativeLayout>
+
+
+
+        </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">मुद्रा\nरूपांतरण</string>
+    <string name="currency_nrate">मुद्रा\nदर</string>
+    <string name="currency_ncalc">मुद्रा\nकैलकुलेटर</string>
+    <string name="all_ncurrencies">सभी\nमुद्राएँ</string>
+    <string name="currency_nscan">मुद्रा\nस्कैन</string>
+    <string name="first">पहला</string>
+    <string name="second">दूसरा</string>
+    <string name="third">तीसरा</string>
+    <string name="fourth">चौथा</string>
+    <string name="fifth">पाँचवाँ</string>
+    <string name="loading">लोड हो रहा है...</string>
+    <string name="from">से</string>
+    <string name="to">तक</string>
+    <string name="widget">विजेट</string>
+    <string name="base_currency">मूल मुद्रा</string>
+    <string name="add">जोड़ें</string>
+    <string name="add_widget">विजेट जोड़ें</string>
+    <string name="currency_convert">मुद्रा रूपांतरण</string>
+    <string name="today">आज</string>
+    <string name="currency_rate">मुद्रा दर</string>
+    <string name="check_rate">दर जांचें</string>
+    <string name="all_currencies">सभी मुद्राएँ</string>
+    <string name="search_currency_or_country">मुद्रा या देश खोजें</string>
+    <string name="exit_application">एप्लिकेशन से बाहर जाएँ</string>
+    <string name="are_you_sure_you_want_to_exit">क्या आप वाकई बाहर जाना चाहते हैं?</string>
+    <string name="no">नहीं</string>
+    <string name="yes">हाँ</string>
+    <string name="language">भाषा</string>
+    <string name="search_currencies">मुद्राएँ खोजें</string>
+    <string name="setting">सेटिंग</string>
+    <string name="contact_us">संपर्क करें</string>
+    <string name="share_app">एप्लिकेशन साझा करें</string>
+    <string name="rate_us">हमें रेट करें</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="pick_image_intent_chooser_title">छवि चुनें</string>
+    <string name="currency_scan">मुद्रा स्कैन</string>
+    <string name="currency_details">मुद्रा विवरण</string>
+    <string name="progressing">प्रगति हो रही है</string>
+    <string name="try_again">फिर प्रयास करें</string>
+    <string name="information">जानकारी</string>
+    <string name="face_value">मूल्य अंकित</string>
+    <string name="country">देश</string>
+    <string name="country_code">देश कोड</string>
+    <string name="crop_image">छवि काटें</string>
+
+</resources>

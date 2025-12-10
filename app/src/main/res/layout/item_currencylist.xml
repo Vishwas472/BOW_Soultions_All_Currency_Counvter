@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layoutDirection="ltr"
+    android:padding="5dp"
+    android:layout_marginTop="5dp"
+    android:background="@android:color/transparent">
+
+    <!-- Row with flag + currency code -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- Flag -->
+        <ImageView
+            android:id="@+id/flagImage"
+            android:layout_width="25dp"
+            android:layout_gravity="start"
+            android:layout_marginStart="10dp"
+            android:layout_height="25dp" />
+
+        <!-- Currency Code -->
+        <TextView
+            android:id="@+id/currencyCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:layout_marginStart="15dp"
+            android:text="GBP"
+            android:textColor="#FFFFFF"
+            android:fontFamily="@font/opensansregular"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- Divider line -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="5dp"
+        android:background="#696B6E" />
+</LinearLayout>

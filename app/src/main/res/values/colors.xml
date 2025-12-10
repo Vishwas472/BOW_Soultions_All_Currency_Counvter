@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="offWhite">#FDFBF7</color>
+    <color name="brown">#6B4F3B</color>
+    <color name="color_primary">#232323</color>
+    <color name="status_bar">#4f4f4f</color>
+    <color name="view_higligted">#33FFFFFF</color>
+    <color name="oranage">#FD7642</color>
+    <color name="red">#D72122</color>
+    <color name="oranage_2">#5CFD7642</color>
+    <color name="black_2">#52091116</color>
+    <color name="chart_colour">#696B6E</color>
+    <color name="Transparent">#FFFFFF00</color>
+    <color name="blue">#4099E8</color>
+
+
+    <color name="native_ad_text_bg">#0072ff</color>
+    <color name="native_ad_txt_border_color">#e53b3b</color>
+    <color name="native_bg_color">#ffffff</color>
+    <color name="native_border_color">#0d2854</color>
+    <color name="native_install_btn_color">#0072ff</color>
+    <color name="native_install_btn_press_color">#005dff</color>
+    <color name="native_off_white_color">#eaf3ff</color>
+    <color name="native_rating_empty_color">#777777</color>
+    <color name="native_rating_fill_color">#00b33c</color>
+    <color name="native_text_color_summery">#666666</color>
+    <color name="native_text_color_title">#333333</color>
+</resources>

@@ -1,0 +1,961 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="ltr">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#232323">
+
+            <RelativeLayout
+                android:id="@+id/rlTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/img_app_titile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="14sp"
+                    android:padding="5dp"
+                    android:src="@drawable/home_title" />
+
+                <ImageView
+                    android:id="@+id/imgPurchse"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toLeftOf="@+id/imgSettings"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_pro" />
+
+                <ImageView
+                    android:id="@+id/imgSettings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_setting" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/adView"
+                android:layout_width="wrap_content"
+                android:minHeight="100dp"
+                android:layout_marginTop="8dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/rlTitle"
+                android:layout_centerHorizontal="true" />
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_above="@+id/lin_bottom">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="65dp"
+                        android:gravity="center_vertical"
+                        android:weightSum="2">
+
+
+                        <LinearLayout
+                            android:id="@+id/lin_From"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="#232323"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/imgFromSearch"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:padding="10dp"
+                                android:src="@drawable/ic_search" />
+
+                            <ImageView
+                                android:id="@+id/imgFromFlag"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="8dp"
+                                android:src="@drawable/ic_india" />
+
+                            <TextView
+                                android:id="@+id/tv_FromCurrency"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/opensansregular"
+                                android:text="INR"
+                                android:textColor="#FFFFFF"
+                                android:textSize="18sp" />
+
+                            <ImageView
+                                android:id="@+id/imgFromDown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="10dp"
+                                android:src="@drawable/ic_drop_down" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_weight="1"
+                            android:gravity="end">
+
+                            <TextView
+                                android:id="@+id/tv_FromSymbol"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:fontFamily="@font/opensansregular"
+                                android:padding="10dp"
+                                android:text="₹"
+                                android:textColor="#FFFFFF"
+                                android:textSize="25sp" />
+
+
+                            <TextView
+                                android:id="@+id/tv_FromValue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:fontFamily="@font/opensansregular"
+                                android:padding="10dp"
+                                android:text="0"
+                                android:textColor="#FFFFFF"
+                                android:textSize="25sp" />
+
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginHorizontal="20dp"
+                        android:layout_marginVertical="2dp"
+                        android:background="@color/view_higligted" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="65dp"
+                        android:gravity="center_vertical"
+                        android:weightSum="2">
+
+
+                        <LinearLayout
+                            android:id="@+id/lin_To"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="#232323"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/imgToSearch"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:padding="10dp"
+                                android:src="@drawable/ic_search" />
+
+                            <ImageView
+                                android:id="@+id/imgToFlag"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="8dp"
+                                android:src="@drawable/ic_usa" />
+
+                            <TextView
+                                android:id="@+id/tv_ToCurrency"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/opensansregular"
+                                android:text="USA"
+                                android:textColor="#FFFFFF"
+                                android:textSize="18sp" />
+
+                            <ImageView
+                                android:id="@+id/imgToDown"
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="10dp"
+                                android:src="@drawable/ic_drop_down" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_weight="1"
+                            android:gravity="end">
+
+                            <TextView
+                                android:id="@+id/tv_ToSymbol"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:fontFamily="@font/opensansregular"
+                                android:padding="10dp"
+                                android:text="$"
+                                android:textColor="#FFFFFF"
+                                android:textSize="25sp" />
+
+
+                            <TextView
+                                android:id="@+id/tv_ToValue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:fontFamily="@font/opensansregular"
+                                android:padding="10dp"
+                                android:text="0"
+                                android:textColor="#FFFFFF"
+                                android:textSize="25sp" />
+
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/reltryAgian"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/rel_To"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginBottom="5dp"
+                        android:background="@drawable/btn_black"
+                        android:visibility="gone">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginVertical="7dp"
+                            android:fontFamily="@font/opensansregular"
+                            android:maxLines="1"
+                            android:text="@string/try_again"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp" />
+                    </RelativeLayout>
+
+                    <LinearLayout
+                        android:id="@+id/buttonGrid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:weightSum="4">
+
+
+                            <RelativeLayout
+                                android:id="@+id/relClear"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="CLR"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relDelete"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="DEL"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relSwap"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:src="@drawable/ic_swap" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relDivide"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <ImageView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_centerVertical="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:src="@drawable/ic_devide" />
+
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="7dp"
+                            android:weightSum="4">
+
+
+                            <RelativeLayout
+                                android:id="@+id/rel_7"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="7"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_8"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="8"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_9"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="9"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relMultiple"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="x"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="7dp"
+                            android:weightSum="4">
+
+
+                            <RelativeLayout
+                                android:id="@+id/rel_4"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="4"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_5"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="5"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_6"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="6"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relMinus"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="-"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="7dp"
+                            android:weightSum="4">
+
+
+                            <RelativeLayout
+                                android:id="@+id/rel_1"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="1"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_2"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="2"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_3"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="3"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relPlus"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_1">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="+"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="7dp"
+                            android:weightSum="4">
+
+
+                            <RelativeLayout
+                                android:id="@+id/rel_0"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="0"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relDot"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="."
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/rel_Percent"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginHorizontal="20dp"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="%"
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                            <RelativeLayout
+                                android:id="@+id/relEqual"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:layout_columnWeight="1"
+                                android:layout_marginHorizontal="5dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/gradient_button_background_orange">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_centerHorizontal="true"
+                                    android:layout_marginVertical="21dp"
+                                    android:fontFamily="@font/opensansregular"
+                                    android:text="="
+                                    android:textColor="#FFFFFF"
+                                    android:textSize="17sp" />
+
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+
+            <LinearLayout
+                android:id="@+id/lin_bottom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:background="#131516"
+                android:orientation="horizontal"
+                android:weightSum="5">
+
+                <LinearLayout
+                    android:id="@+id/linCurrencyconverter"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/img_bt_home"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/ic_convert_base" />
+
+
+                    <TextView
+                        android:id="@+id/txt_bt_home"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/opensansregular"
+                        android:gravity="center"
+                        android:text="@string/currency_nconvert"
+                        android:textColor="#696B6E"
+                        android:textSize="10dp" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linCurrencyRate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/img_bt_tranlate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/ic_graph_base" />
+
+
+                    <TextView
+                        android:id="@+id/txt_rate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/opensansregular"
+                        android:gravity="center"
+                        android:text="@string/currency_nrate"
+                        android:textColor="#696B6E"
+                        android:textSize="10dp" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/lin_currency_calc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/img_calc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/ic_calc" />
+
+
+                    <TextView
+                        android:id="@+id/txt_bt_traslate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/opensansregular"
+                        android:gravity="center"
+                        android:text="@string/currency_ncalc"
+                        android:textColor="#FD8C0B"
+                        android:textSize="10dp" />
+
+                    <ImageView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/selected_bg" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linCurrencyScan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/img_bt_camera"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/ic_scan_base" />
+
+
+                    <TextView
+                        android:id="@+id/txt_bt_camera"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/opensansregular"
+                        android:gravity="center"
+                        android:text="@string/currency_nscan"
+                        android:textColor="#696B6E"
+                        android:textSize="10dp" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/linallCurrency"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:padding="3dp">
+
+                    <ImageView
+                        android:id="@+id/img_bt_settings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:src="@drawable/ic_currencies_base" />
+
+
+                    <TextView
+                        android:id="@+id/txt_bt_Settings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="@font/opensansregular"
+                        android:gravity="center"
+                        android:text="@string/all_ncurrencies"
+                        android:textColor="#696B6E"
+                        android:textSize="10dp" />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

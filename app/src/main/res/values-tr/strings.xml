@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">Para Birimi\nDönüştür</string>
+    <string name="currency_nrate">Para Birimi\nKuru</string>
+    <string name="currency_ncalc">Para Birimi\nHesapla</string>
+    <string name="all_ncurrencies">Tüm\nPara Birimleri</string>
+    <string name="currency_nscan">Para Birimi\nTara</string>
+    <string name="first">Birinci</string>
+    <string name="second">İkinci</string>
+    <string name="third">Üçüncü</string>
+    <string name="fourth">Dördüncü</string>
+    <string name="fifth">Beşinci</string>
+    <string name="loading">Yükleniyor...</string>
+    <string name="from">Kimden</string>
+    <string name="to">Kime</string>
+    <string name="widget">Widget</string>
+    <string name="base_currency">Ana Para Birimi</string>
+    <string name="add">Ekle</string>
+    <string name="add_widget">Widget Ekle</string>
+    <string name="currency_convert">Para Birimi Dönüştür</string>
+    <string name="today">Bugün</string>
+    <string name="currency_rate">Para Birimi Kuru</string>
+    <string name="check_rate">Kuru Kontrol Et</string>
+    <string name="all_currencies">Tüm Para Birimleri</string>
+    <string name="search_currency_or_country">Para Birimi veya Ülke Ara</string>
+    <string name="exit_application">Uygulamadan Çık</string>
+    <string name="are_you_sure_you_want_to_exit">Çıkmak istediğinizden emin misiniz?</string>
+    <string name="no">Hayır</string>
+    <string name="yes">Evet</string>
+    <string name="language">Dil</string>
+    <string name="search_currencies">Para Birimi Ara</string>
+    <string name="setting">Ayarlar</string>
+    <string name="contact_us">Bize Ulaşın</string>
+    <string name="share_app">Uygulamayı Paylaş</string>
+    <string name="rate_us">Bizi Değerlendir</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+    <string name="pick_image_intent_chooser_title">Resim Seç</string>
+    <string name="currency_scan">Para Birimi Tarama</string>
+    <string name="currency_details">Para Birimi Detayları</string>
+    <string name="progressing">Devam Ediyor</string>
+    <string name="try_again">Tekrar Deneyin</string>
+    <string name="information">Bilgi</string>
+    <string name="face_value">Nominal Değer</string>
+    <string name="country">Ülke</string>
+    <string name="country_code">Ülke Kodu</string>
+    <string name="crop_image">Resmi Kırp</string>
+
+</resources>

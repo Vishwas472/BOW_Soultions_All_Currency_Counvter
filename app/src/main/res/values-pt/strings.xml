@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name" translatable="false">Conversor de Todas as Moedas</string>
+    <string name="currency_nconvert">Conversor\nMoeda</string>
+    <string name="currency_nrate">Taxa\nCambial</string>
+    <string name="currency_ncalc">Calculadora\nMoeda</string>
+    <string name="all_ncurrencies">Todas as\nMoedas</string>
+    <string name="currency_nscan">Scanner de\nMoeda</string>
+    <string name="first">Primeiro</string>
+    <string name="second">Segundo</string>
+    <string name="third">Terceiro</string>
+    <string name="fourth">Quarto</string>
+    <string name="fifth">Quinto</string>
+    <string name="loading">Carregando...</string>
+    <string name="from">De</string>
+    <string name="to">Para</string>
+    <string name="widget">Widget</string>
+    <string name="base_currency">Moeda Base</string>
+    <string name="add">Adicionar</string>
+    <string name="add_widget">Adicionar Widget</string>
+    <string name="currency_convert">Conversão de Moeda</string>
+    <string name="today">Hoje</string>
+    <string name="currency_rate">Taxa de Moeda</string>
+    <string name="check_rate">Verificar Taxa</string>
+    <string name="all_currencies">Todas as moedas</string>
+    <string name="search_currency_or_country">Pesquisar Moeda ou País</string>
+    <string name="exit_application">Sair do Aplicativo</string>
+    <string name="are_you_sure_you_want_to_exit">Tem certeza de que deseja sair?</string>
+    <string name="no">Não</string>
+    <string name="yes">Sim</string>
+    <string name="language">Idioma</string>
+    <string name="search_currencies">Pesquisar moedas</string>
+    <string name="setting">Configurações</string>
+    <string name="contact_us">Contato</string>
+    <string name="share_app">Compartilhar App</string>
+    <string name="rate_us">Avalie-nos</string>
+    <string name="privacy_policy">Política de Privacidade</string>
+    <string name="pick_image_intent_chooser_title">Escolher Imagem</string>
+    <string name="currency_scan">Escanear Moeda</string>
+    <string name="currency_details">Detalhes da Moeda</string>
+    <string name="progressing">Em Progresso</string>
+    <string name="try_again">Tente Novamente</string>
+    <string name="information">Informação</string>
+    <string name="face_value">Valor Nominal</string>
+    <string name="country">País</string>
+    <string name="country_code">Código do País</string>
+    <string name="crop_image">Cortar Imagem</string>
+
+</resources>

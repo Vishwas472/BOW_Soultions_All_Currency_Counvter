@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="currency_nconvert">تحويل\nالعملة</string>
+    <string name="currency_nrate">سعر\nالعملة</string>
+    <string name="currency_ncalc">حساب\nالعملة</string>
+    <string name="all_ncurrencies">جميع\nالعملات</string>
+    <string name="currency_nscan">مسح\nالعملة</string>
+    <string name="first">الأول</string>
+    <string name="second">الثاني</string>
+    <string name="third">الثالث</string>
+    <string name="fourth">الرابع</string>
+    <string name="fifth">الخامس</string>
+    <string name="loading">جارٍ التحميل...</string>
+    <string name="from">من</string>
+    <string name="to">إلى</string>
+    <string name="widget">ودجت</string>
+    <string name="base_currency">العملة الأساسية</string>
+    <string name="add">إضافة</string>
+    <string name="add_widget">إضافة ودجت</string>
+    <string name="currency_convert">تحويل العملة</string>
+    <string name="today">اليوم</string>
+    <string name="currency_rate">سعر العملة</string>
+    <string name="check_rate">تحقق من السعر</string>
+    <string name="all_currencies">جميع العملات</string>
+    <string name="search_currency_or_country">ابحث عن العملة أو الدولة</string>
+    <string name="exit_application">خروج من التطبيق</string>
+    <string name="are_you_sure_you_want_to_exit">هل أنت متأكد أنك تريد الخروج؟</string>
+    <string name="no">لا</string>
+    <string name="yes">نعم</string>
+    <string name="language">اللغة</string>
+    <string name="search_currencies">ابحث عن العملات</string>
+    <string name="setting">الإعدادات</string>
+    <string name="contact_us">اتصل بنا</string>
+    <string name="share_app">مشاركة التطبيق</string>
+    <string name="rate_us">قيمنا</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="pick_image_intent_chooser_title">اختر صورة</string>
+    <string name="currency_scan">مسح العملة</string>
+    <string name="currency_details">تفاصيل العملة</string>
+    <string name="progressing">جارٍ التنفيذ</string>
+    <string name="try_again">حاول مرة أخرى</string>
+    <string name="information">معلومات</string>
+    <string name="face_value">القيمة الاسمية</string>
+    <string name="country">البلد</string>
+    <string name="country_code">رمز البلد</string>
+    <string name="crop_image">قص الصورة</string>
+
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr"
+    android:layout_margin="8dp">
+
+
+    <!-- Number -->
+    <TextView
+        android:id="@+id/tvNumber"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/opensansregular"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/opensansregular"
+        android:gravity="center"
+        android:text="Jul 10, 2025"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp" />
+
+    <!-- Price -->
+    <TextView
+        android:id="@+id/tvRate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="0.70903"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/opensansregular"
+        android:textSize="15sp" />
+
+    <!-- Change -->
+    <TextView
+        android:id="@+id/tvChange"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="+0.002%"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:fontFamily="@font/opensansregular"
+        android:textStyle="bold" />
+
+
+</LinearLayout>
